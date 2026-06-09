@@ -4,10 +4,10 @@ import { Link } from "react-router-dom";
 function Navigation() {
   return (
     <nav className="nav-bar">
-      <Link to="/">About</Link>
-      <Link to="/skills">Skills</Link>
-      <p>projects</p>
-      <p>contact</p>
+      <Link to="/">about</Link>
+      <Link to="/skills">skils</Link>
+      <Link to="/projects">projects</Link>
+      <Link to="/contact">contact</Link>
     </nav>
   );
 }
